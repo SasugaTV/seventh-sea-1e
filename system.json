@@ -5,7 +5,7 @@
   "version": "0.2.0",
   "compatibility": { "minimum": "12", "verified": "14" },
   "authors": [
-    { "name": "SasugaTV", "url": "https://github.com/SasugaTV", "email": "jeremyglassford@gmail.com" }
+    { "name": "SasugaTV", "url": "https://github.com/SasugaTV" }
   ],
   "esmodules": [ "module/seventh-sea.mjs" ],
   "styles":    [ "css/seventh-sea.css" ],
